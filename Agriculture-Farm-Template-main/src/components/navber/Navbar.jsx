@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 // import logo from "../../assest/agri_logo.png";
-import logo from "../../images/logonew.png";
+import logo from "../../images/logo.png";
 import "./Navbar.css";
 import { RiMenu2Fill } from "react-icons/ri";
 import { RxCross2 } from "react-icons/rx";
@@ -54,9 +54,12 @@ const Navbar = () => {
           src={logo}
           alt=""
           className={`${
-            isMobile ? "w-[40px] h-[34px]" : "w-[57px] h-[45px] logo-img"
-          }  `}
+            isMobile
+              ? "w-[40px] h-[34px]"
+              : "w-[100px] h-[100px]  object-cover logo-img"
+          }`}
         />
+
         {isMobile && menu && (
           <RxCross2
             cursor="pointer"
@@ -94,15 +97,15 @@ const Navbar = () => {
           >
             Home
           </Link>
-          <Link
+
+          {/* <Link
             to="/blog"
             className={`${isScrolled ? "nav-item" : "nav-item-hover"} 
-               
+
           `}
           >
             Blog
-          </Link>
-         
+          </Link> */}
 
           <Link
             to="/projects"
@@ -117,12 +120,12 @@ const Navbar = () => {
             About
           </Link>
           <Link
-                  to="/contactUs"
-                  className={`${isScrolled ? "nav-item" : "nav-item-hover"} `}
-                >
-                  Contact us
-                </Link>
-                <li className="relative group">
+            to="/contactUs"
+            className={`${isScrolled ? "nav-item" : "nav-item-hover"} `}
+          >
+            Contact us
+          </Link>
+          <li className="relative group">
             <Link
               to="#"
               className={`${isScrolled ? "nav-item" : "nav-item-hover"} ${
@@ -169,7 +172,7 @@ const Navbar = () => {
                   to="/partnership"
                   className={`${isScrolled ? "nav-item" : "nav-item-hover"}`}
                 >
-                  Patners
+                  Partners
                 </Link>
               </li>
               <li>
@@ -177,7 +180,7 @@ const Navbar = () => {
                   to="/involved"
                   className={`${isScrolled ? "nav-item" : "nav-item-hover"}`}
                 >
-                  Invloved
+                  Involved
                 </Link>
               </li>
               <li>
@@ -201,17 +204,16 @@ const Navbar = () => {
                   to="/ouraproach"
                   className={`${isScrolled ? "nav-item" : "nav-item-hover"}`}
                 >
-                  our Aproach
+                  our Approach
                 </Link>
               </li>
               <li>
-              <Link
-            to="/faq"
-            className={`${isScrolled ? "nav-item" : "nav-item-hover"}`}
-          >
-            FAQ
-          </Link>
-               
+                <Link
+                  to="/faq"
+                  className={`${isScrolled ? "nav-item" : "nav-item-hover"}`}
+                >
+                  FAQ
+                </Link>
               </li>
             </ul>
           </li>
